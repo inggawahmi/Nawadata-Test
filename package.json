@@ -1,0 +1,9 @@
+{
+  "name": "nawadata-test",
+  "version": "1.0.0",
+  "description": "Recruitment test solutions",
+  "main": "sort_char.js",
+  "scripts": {
+    "start": "node sort_char.js"
+  }
+}
